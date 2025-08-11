@@ -1,0 +1,66 @@
+{
+  "polyfillFiles": [
+    "static/chunks/polyfills-c67a75d1b6f99dc8.js"
+  ],
+  "devFiles": [],
+  "ampDevFiles": [],
+  "lowPriorityFiles": [
+    "static/irds--JgoXagXqwBFTWO1/_buildManifest.js",
+    "static/irds--JgoXagXqwBFTWO1/_ssgManifest.js"
+  ],
+  "rootMainFiles": [],
+  "pages": {
+    "/": [
+      "static/chunks/webpack-8fa1640cc84ba8fe.js",
+      "static/chunks/framework-2c79e2a64abdb08b.js",
+      "static/chunks/main-f11614d8aa7ee555.js",
+      "static/chunks/172-9e45d74200f9285b.js",
+      "static/css/d8ca9b5483983fe9.css",
+      "static/chunks/pages/index-41ac84e9375bce8a.js"
+    ],
+    "/404": [
+      "static/chunks/webpack-8fa1640cc84ba8fe.js",
+      "static/chunks/framework-2c79e2a64abdb08b.js",
+      "static/chunks/main-f11614d8aa7ee555.js",
+      "static/css/a1014cfd80af2695.css",
+      "static/chunks/pages/404-d5b458e1721af9d4.js"
+    ],
+    "/_app": [
+      "static/chunks/webpack-8fa1640cc84ba8fe.js",
+      "static/chunks/framework-2c79e2a64abdb08b.js",
+      "static/chunks/main-f11614d8aa7ee555.js",
+      "static/css/8e18f0b0b4dfd9a6.css",
+      "static/chunks/pages/_app-fe8d92599f84e4c0.js"
+    ],
+    "/_error": [
+      "static/chunks/webpack-8fa1640cc84ba8fe.js",
+      "static/chunks/framework-2c79e2a64abdb08b.js",
+      "static/chunks/main-f11614d8aa7ee555.js",
+      "static/chunks/pages/_error-8353112a01355ec2.js"
+    ],
+    "/films/[id]": [
+      "static/chunks/webpack-8fa1640cc84ba8fe.js",
+      "static/chunks/framework-2c79e2a64abdb08b.js",
+      "static/chunks/main-f11614d8aa7ee555.js",
+      "static/chunks/172-9e45d74200f9285b.js",
+      "static/css/7e1ae0b17d5c8273.css",
+      "static/chunks/pages/films/[id]-b5071d7ee0a0ba77.js"
+    ],
+    "/search": [
+      "static/chunks/webpack-8fa1640cc84ba8fe.js",
+      "static/chunks/framework-2c79e2a64abdb08b.js",
+      "static/chunks/main-f11614d8aa7ee555.js",
+      "static/chunks/172-9e45d74200f9285b.js",
+      "static/css/c3475bfce64793a9.css",
+      "static/chunks/pages/search-911852b1578c80fc.js"
+    ],
+    "/setting": [
+      "static/chunks/webpack-8fa1640cc84ba8fe.js",
+      "static/chunks/framework-2c79e2a64abdb08b.js",
+      "static/chunks/main-f11614d8aa7ee555.js",
+      "static/css/4072df60f652130c.css",
+      "static/chunks/pages/setting-323480a50246aed2.js"
+    ]
+  },
+  "ampFirstPages": []
+}

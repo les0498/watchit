@@ -1,0 +1,10 @@
+{
+  "/_app": "pages/_app.js",
+  "/404": "pages/404.html",
+  "/": "pages/index.html",
+  "/search": "pages/search.html",
+  "/_document": "pages/_document.js",
+  "/films/[id]": "pages/films/[id].html",
+  "/setting": "pages/setting.html",
+  "/_error": "pages/_error.js"
+}
